@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <!-- AVAGalaga's icon: a violet mothership hanging in a starfield, casting a blue capture beam down in rings, while
+       raiders swoop in along a dotted dive path and two bolts fly up at them, in our own colours and shapes. The
+       source of AppIcon.ico, AppIcon.png and AppIcon.icns: run make-icons.sh after changing it. AppIcon-small.svg is
+       the same picture with fewer, heavier shapes, for 24 px and under. -->
+  <defs>
+    <linearGradient id="space" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#06081e"/>
+      <stop offset="1" stop-color="#1a1048"/>
+    </linearGradient>
+    <linearGradient id="beam" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5ad8ff" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#5ad8ff" stop-opacity="0.15"/>
+    </linearGradient>
+    <clipPath id="tile"><rect x="8" y="8" width="240" height="240" rx="52"/></clipPath>
+  </defs>
+  <g clip-path="url(#tile)">
+    <rect x="8" y="8" width="240" height="240" fill="url(#space)"/>
+    <g fill="#ffffff">
+      <circle cx="34" cy="40" r="2.5"/><circle cx="210" cy="34" r="3"/><circle cx="58" cy="150" r="2.5"/>
+      <circle cx="224" cy="120" r="2.5"/><circle cx="30" cy="212" r="3"/><circle cx="196" cy="226" r="2.5"/>
+      <circle cx="146" cy="24" r="2"/><circle cx="92" cy="210" r="2"/>
+    </g>
+    <!-- the capture beam, in rings -->
+    <path d="M112 84 L144 84 L196 216 L60 216 Z" fill="url(#beam)"/>
+    <g fill="none" stroke="#bff0ff" stroke-width="5" stroke-linecap="round">
+      <path d="M100 124 Q128 134 156 124"/>
+      <path d="M86 160 Q128 174 170 160"/>
+      <path d="M72 196 Q128 214 184 196"/>
+    </g>
+    <!-- the mothership: a cut diamond with a glowing eye -->
+    <g stroke="#1a0630" stroke-width="5" stroke-linejoin="round">
+      <path d="M128 40 L178 66 L156 90 L100 90 L78 66 Z" fill="#a03ae0"/>
+      <path d="M78 66 L50 54 L66 80 Z M178 66 L206 54 L190 80 Z" fill="#e0408a"/>
+      <circle cx="128" cy="68" r="11" fill="#ffd84a"/>
+    </g>
+    <!-- raiders on a dotted dive path -->
+    <path d="M226 168 Q212 120 236 92" fill="none" stroke="#ff8a3a" stroke-width="4" stroke-dasharray="2 10" stroke-linecap="round"/>
+    <g stroke="#3a1006" stroke-width="4" stroke-linejoin="round" fill="#ff8a3a">
+      <path d="M214 178 L234 170 L230 192 L222 186 Z"/>
+      <path d="M24 98 L44 104 L32 120 L30 110 Z"/>
+    </g>
+    <!-- bolts flying up -->
+    <path d="M128 232 L128 216 M128 196 L128 182" stroke="#ff4a5a" stroke-width="7" stroke-linecap="round"/>
+  </g>
+  <rect x="8.5" y="8.5" width="239" height="239" rx="51.5" fill="none" stroke="#5a3aa8" stroke-opacity="0.7" stroke-width="5"/>
+</svg>
